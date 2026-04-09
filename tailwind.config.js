@@ -66,4 +66,10 @@ export default {
     },
   },
   plugins: [],
+  safelist: [
+    'from-blue-500', 'to-indigo-600', 'shadow-blue-500/20', 'bg-blue-50', 'text-blue-600', 'border-blue-100', 'bg-blue-100', 'text-blue-700',
+    'from-emerald-500', 'to-teal-600', 'shadow-emerald-500/20', 'bg-emerald-50', 'text-emerald-600', 'border-emerald-100', 'bg-emerald-100', 'text-emerald-700',
+    'from-pink-500', 'to-rose-600', 'shadow-pink-500/20', 'bg-pink-50', 'text-pink-600', 'border-pink-100', 'bg-pink-100', 'text-pink-700',
+    'from-amber-500', 'to-orange-600', 'shadow-amber-500/20', 'bg-amber-50', 'text-amber-600', 'border-amber-100', 'bg-amber-100', 'text-amber-700',
+  ],
 }

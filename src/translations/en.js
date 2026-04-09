@@ -2,12 +2,12 @@ const en = {
   // Navbar
   nav: {
     home: 'Home',
-    about: 'About Us',
+    about: 'About',
     services: 'Services',
     facilities: 'Facilities',
     programs: 'Programs',
     gallery: 'Gallery',
-    getInvolved: 'Get Involved',
+    getInvolved: 'Join',
     contact: 'Contact',
     donate: 'Donate Now',
     language: 'मराठी',
@@ -142,6 +142,54 @@ const en = {
       { title: '80G Certification', desc: 'Tax benefits for donors — your contributions are eligible for deduction when filing income tax.' },
       { title: 'Audited Accounts', desc: 'Our financial records are regularly audited, ensuring complete transparency and accountability.' },
       { title: 'Government Registered', desc: 'Legally registered under the applicable trust and society acts, compliant with all regulations.' },
+    ],
+  },
+
+  // Team Section
+  team: {
+    sectionTag: 'Our Leadership',
+    title: 'Meet Our',
+    titleHighlight: 'Leader',
+    subtitle: 'Driven by passion and commitment, our leadership steers the organization towards its mission of creating a just and equitable society.',
+    president: {
+      name: 'Santosh Kamble',
+      role: 'President',
+      bio: 'Santosh Kamble is the founding President of भोई समाज आश्रय संस्था, पुणे. With decades of dedicated service to the community, he has been the driving force behind the organization\'s mission to uplift underprivileged and marginalized communities. Under his visionary leadership, the organization has grown from a small community initiative into a registered NGO impacting thousands of lives across Maharashtra.',
+      quote: '"Every individual deserves equal opportunities for growth, education, and a dignified life. Our work is a step towards building that future."',
+    },
+  },
+
+  // Working Sectors
+  sectors: {
+    sectionTag: 'Working Sectors',
+    title: 'Areas of',
+    titleHighlight: 'Impact',
+    subtitle: 'We work across multiple critical sectors to create holistic and sustainable change in the lives of those we serve.',
+    items: [
+      {
+        title: 'Education',
+        desc: 'Education is the cornerstone of empowerment. We provide academic mentoring, scholarship guidance, competitive exam coaching (UPSC, MPSC), and digital literacy programs to students from economically weaker backgrounds. Our hostels offer a conducive learning environment with study halls, libraries, and access to experienced educators.',
+        stats: '500+ Students Empowered',
+        icon: 'education',
+      },
+      {
+        title: 'Health Care',
+        desc: 'Good health is fundamental to a productive life. We organize regular health check-up camps, nutrition awareness drives, mental health counseling sessions, and first-aid training for our hostel residents and community members. We also facilitate access to affordable medical services and hygiene awareness programs.',
+        stats: '20+ Health Camps Organized',
+        icon: 'health',
+      },
+      {
+        title: 'Women Empowerment',
+        desc: 'We are deeply committed to empowering women through dedicated skill development workshops, self-defense training, financial literacy programs, and career counseling. Our girls\' hostel provides a safe and nurturing environment with female wardens, CCTV surveillance, and regular empowerment sessions to build confidence and self-reliance.',
+        stats: '200+ Women Supported',
+        icon: 'women',
+      },
+      {
+        title: 'Social Welfare',
+        desc: 'Our social welfare initiatives address the broader needs of marginalized communities. From providing safe and affordable hostel accommodations to running community awareness campaigns, vocational training, and advocacy for social justice — we work to bridge the gap between privilege and opportunity for a more inclusive society.',
+        stats: '10+ Years of Service',
+        icon: 'welfare',
+      },
     ],
   },
 

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { FaHome, FaGraduationCap, FaTools, FaBookReader, FaHeart, FaArrowRight } from 'react-icons/fa';
+import { FaHome, FaGraduationCap, FaTools, FaBookReader, FaHeart, FaArrowRight, FaHeartbeat, FaFemale, FaHandsHelping } from 'react-icons/fa';
 import { useLanguage } from '../context/LanguageContext';
 import SectionHeading from '../components/SectionHeading';
 import Card from '../components/Card';
@@ -168,6 +168,75 @@ export default function Home() {
               <StatCard number={10} label={t.stats.years} icon="⭐" />
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Working Sectors Section */}
+      <section className="section-padding bg-white">
+        <div className="container-custom">
+          <SectionHeading
+            tag={t.sectors.sectionTag}
+            title={t.sectors.title}
+            highlight={t.sectors.titleHighlight}
+            subtitle={t.sectors.subtitle}
+          />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {t.sectors.items.map((sector, index) => {
+              const iconMap = {
+                education: <FaGraduationCap className="text-2xl" />,
+                health: <FaHeartbeat className="text-2xl" />,
+                women: <FaFemale className="text-2xl" />,
+                welfare: <FaHandsHelping className="text-2xl" />,
+              };
+              const colorMap = {
+                education: 'from-blue-500 to-indigo-600 shadow-blue-500/20',
+                health: 'from-emerald-500 to-teal-600 shadow-emerald-500/20',
+                women: 'from-pink-500 to-rose-600 shadow-pink-500/20',
+                welfare: 'from-amber-500 to-orange-600 shadow-amber-500/20',
+              };
+              const statColorMap = {
+                education: 'bg-blue-100 text-blue-700',
+                health: 'bg-emerald-100 text-emerald-700',
+                women: 'bg-pink-100 text-pink-700',
+                welfare: 'bg-amber-100 text-amber-700',
+              };
+              return (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                  whileHover={{ y: -8, transition: { duration: 0.3 } }}
+                  className="relative group bg-white rounded-2xl p-6 border border-gray-100 shadow-lg hover:shadow-xl transition-all"
+                >
+                  <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${colorMap[sector.icon]} flex items-center justify-center text-white mb-4 shadow-lg`}>
+                    {iconMap[sector.icon]}
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">{sector.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed mb-4 line-clamp-3">{sector.desc}</p>
+                  <span className={`inline-block px-3 py-1 rounded-full text-xs font-semibold ${statColorMap[sector.icon]}`}>
+                    {sector.stats}
+                  </span>
+                </motion.div>
+              );
+            })}
+          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.4 }}
+            className="text-center mt-10"
+          >
+            <Link
+              to="/about"
+              className="inline-flex items-center gap-2 px-8 py-3 bg-gradient-to-r from-primary-600 to-primary-800 hover:from-primary-700 hover:to-primary-900 text-white font-semibold rounded-xl transition-all duration-300 hover:scale-105 shadow-lg shadow-primary-500/20"
+            >
+              Learn More About Our Work
+              <FaArrowRight className="text-sm" />
+            </Link>
+          </motion.div>
         </div>
       </section>
 
